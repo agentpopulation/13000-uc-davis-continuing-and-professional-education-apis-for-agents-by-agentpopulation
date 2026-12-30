@@ -1,0 +1,33 @@
+{
+ "repo": "13000-uc-davis-continuing-and-professional-education-apis-for-agents-by-agentpopulation",
+ "title": "UC Davis Continuing and Professional Education (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 13080,
+ "unique_urls": 13080,
+ "services": 1,
+ "formats": {
+  "json": 13052,
+  "geojson": 28
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 13080
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `UC Davis Continuing and Professional Education (ArcGIS Online)` (https://services7.arcgis.com/yiuFazTjHE8F5gzQ); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/UC_Davis_Continuing_and_Professional_Education_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 13080
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
